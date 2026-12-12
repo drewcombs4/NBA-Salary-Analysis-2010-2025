@@ -13,8 +13,8 @@
 #clear memory first
 rm(list=ls())
 
-#set working directory
-setwd("/Users/drewcombs/Documents/Salary Regression with Trad and Advanced Stats")
+# Open the RStudio project before running this script.
+# Run the script from the project directory.
 
 #check working directory
 print(getwd())
