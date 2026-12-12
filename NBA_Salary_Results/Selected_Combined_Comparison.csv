@@ -1,0 +1,11 @@
+"Model","N","Adjusted_R2"
+"Full combined",7275,0.653256993878881
+"Reduced combined",7275,0.651327454600821
+"All traditional counterparts",7275,0.650399631670788
+"All advanced counterparts",7275,0.649516237759383
+"Neither counterpart",7275,0.648816983423492
+"Mixed counterparts",7275,0.65047083612111
+"Mixed without USG and shot rates",7275,0.650372183586058
+"Mixed VORP instead of win
+    shares",7275,0.650506875633462
+"Earlier selected combined",7275,0.65014202761233

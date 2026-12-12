@@ -1,0 +1,7 @@
+"Model","N","Adjusted_R2"
+"Original",7275,0.584964819540197
+"Age + quadratic experience",7275,0.611682291770474
+"Quadratic experience",7275,0.611298760270806
+"Age only",7275,0.574939135756969
+"Quadratic age",7275,0.583524065373427
+"Quadratic age + experience",7275,0.598888486269063
