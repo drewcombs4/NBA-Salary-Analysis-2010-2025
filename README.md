@@ -1,23 +1,23 @@
-The Explanatory Power of Traditional and Advanced Statistics in Determining NBA Player Salaries
+# The Explanatory Power of Traditional and Advanced Statistics in Determining NBA Player Salaries
 
-An Analysis of NBA Player Performance and Compensation from 2010–2025
+### An Analysis of NBA Player Performance and Compensation from 2010–2025
 
-Andrew Combs
-Temple University | Independent Study
-Professor James M. Kelly
+Andrew Combs  
+Temple University | Independent Study  
+Professor James M. Kelly  
 December 2026
 
-Overview
+## Overview
 
 This study examines whether adding advanced statistics to traditional statistics provides additional explanatory power when determining NBA player salaries from 2010–2025. I compare five multiple linear regression models to determine how much explanatory power traditional and advanced statistics provide individually and when combined.
 
-Data
+## Data
 
 The original dataset was collected from Kaggle and contained traditional box score statistics and NBA player salary information. I collected additional player statistics, years of NBA experience, and draft information using Basketball-Reference and NBA.com.
 
 The final sample includes 7,275 player-season observations for 1,655 individual NBA players across sixteen NBA seasons.
 
-Methodology
+## Methodology
 
 I use multiple linear regression with the natural logarithm of NBA player salary as my dependent variable. I compare five regression models:
 
@@ -35,7 +35,7 @@ All five models include the same control variables and year, team, and position 
 
 I use adjusted R-squared as my primary measure of model fit because the models have different numbers of independent variables. I also conduct specification tests to account for multicollinearity and sensitivity tests to determine whether my findings change depending on which players are included in the sample or how player salary is measured.
 
-Findings
+## Findings
 
 When comparing my main regression models, I found that the traditional statistics model had a slightly higher adjusted R-squared (0.6496) than the advanced statistics model (0.6492).
 
@@ -47,7 +47,7 @@ Although the traditional statistics model performed slightly better when using t
 
 These findings show that adding advanced statistics to traditional statistics provides additional explanatory power, although the increase is small and the explanatory power of each group of statistics can differ depending on which players are included in the sample.
 
-Repository Contents
+## Repository Contents
 
 NBA player salary and performance dataset
 
